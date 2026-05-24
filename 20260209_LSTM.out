@@ -1,0 +1,263 @@
+nohup: 忽略输入
+✅ 目录结构已创建:
+   今日目录: /public/home/hpc/zhulei/superman/quant/code/012_LSTM-Transformer_predict_stock_01/output/20260209
+   模型目录: /public/home/hpc/zhulei/superman/quant/code/012_LSTM-Transformer_predict_stock_01/output/20260209/models
+   预测目录: /public/home/hpc/zhulei/superman/quant/code/012_LSTM-Transformer_predict_stock_01/output/20260209/predictions
+   图表目录: /public/home/hpc/zhulei/superman/quant/code/012_LSTM-Transformer_predict_stock_01/output/20260209/predictions/plots
+   详情目录: /public/home/hpc/zhulei/superman/quant/code/012_LSTM-Transformer_predict_stock_01/output/20260209/predictions/details
+[2026-02-09 12:41:12] [INFO] [main] 测试数据泄露修复...
+[2026-02-09 12:41:12] [INFO] [feature_engineer] 开始加载指数数据...
+[2026-02-09 12:41:12] [INFO] [feature_engineer] 为股票shangzhengzhishu计算技术指标...
+[2026-02-09 12:41:13] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:13] [INFO] [feature_engineer] 成功加载指数: 上证指数 (shangzhengzhishu), 数据形状: (3911, 71)
+[2026-02-09 12:41:13] [INFO] [feature_engineer] 为股票shenzhengzongzhi计算技术指标...
+[2026-02-09 12:41:15] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:15] [INFO] [feature_engineer] 成功加载指数: 深证综指 (shenzhengzongzhi), 数据形状: (3911, 71)
+[2026-02-09 12:41:15] [INFO] [feature_engineer] 为股票shangzheng50计算技术指标...
+[2026-02-09 12:41:17] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:17] [INFO] [feature_engineer] 成功加载指数: 上证50 (shangzheng50), 数据形状: (3911, 71)
+[2026-02-09 12:41:17] [INFO] [feature_engineer] 为股票hushen300计算技术指标...
+[2026-02-09 12:41:18] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:18] [INFO] [feature_engineer] 成功加载指数: 沪深300 (hushen300), 数据形状: (3911, 71)
+[2026-02-09 12:41:18] [INFO] [feature_engineer] 为股票zhongzheng500计算技术指标...
+[2026-02-09 12:41:20] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:20] [INFO] [feature_engineer] 成功加载指数: 中证500 (zhongzheng500), 数据形状: (3911, 71)
+[2026-02-09 12:41:20] [INFO] [feature_engineer] 为股票shenzhengchengzhi计算技术指标...
+[2026-02-09 12:41:22] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:22] [INFO] [feature_engineer] 成功加载指数: 深证成指 (shenzhengchengzhi), 数据形状: (3911, 71)
+[2026-02-09 12:41:22] [INFO] [feature_engineer] 指数数据加载完成，共加载6个指数
+[2026-02-09 12:41:22] [INFO] [feature_engineer] 开始为股票600894准备特征...
+[2026-02-09 12:41:22] [INFO] [feature_engineer] 成功加载股票数据: 600894, 原始形状: (3911, 15)
+[2026-02-09 12:41:22] [INFO] [feature_engineer] 为股票600894计算技术指标...
+[2026-02-09 12:41:24] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:24] [INFO] [feature_engineer] 为股票600894计算指数特征...
+[2026-02-09 12:41:24] [INFO] [feature_engineer] 指数特征计算完成，新增特征数: 12
+[2026-02-09 12:41:24] [INFO] [feature_engineer] 为股票600894计算增强特征...
+[2026-02-09 12:41:25] [INFO] [feature_engineer] 增强特征计算完成，新增特征数: 9
+[2026-02-09 12:41:25] [INFO] [feature_engineer] 股票600894特征准备完成，最终形状: (800, 100)
+[2026-02-09 12:41:25] [INFO] [main] 测试股票600894特征数据检查:
+[2026-02-09 12:41:25] [INFO] [main] 数据形状: (800, 100)
+[2026-02-09 12:41:25] [INFO] [main] 技术指标NaN总数: 0
+[2026-02-09 12:41:25] [INFO] [main] 前5行数据预览:
+[2026-02-09 12:41:25] [INFO] [main] 行0: {'date': Timestamp('2022-10-25 00:00:00'), 'close': 5.1366, 'MA20': 5.141942064, 'target': 1.4399999999999968}
+[2026-02-09 12:41:25] [INFO] [main] 行1: {'date': Timestamp('2022-10-26 00:00:00'), 'close': 5.21056704, 'MA20': 5.1382437119999995, 'target': 0.1577287066246047}
+[2026-02-09 12:41:25] [INFO] [main] 行2: {'date': Timestamp('2022-10-27 00:00:00'), 'close': 5.2187856, 'MA20': 5.135778144, 'target': -2.834645669291347}
+[2026-02-09 12:41:25] [INFO] [main] 行3: {'date': Timestamp('2022-10-28 00:00:00'), 'close': 5.07085152, 'MA20': 5.135367216, 'target': 3.2414910858995283}
+[2026-02-09 12:41:25] [INFO] [main] 行4: {'date': Timestamp('2022-10-31 00:00:00'), 'close': 5.23522272, 'MA20': 5.130847008, 'target': 1.4128728414442682}
+================================================================================
+LSTM-Transformer股票预测系统（优化增强版）
+================================================================================
+启动时间: 2026-02-09 12:41:25
+数据目录: /public/home/hpc/zhulei/superman/quant/data/input
+运行模式: schedule
+预测时间窗口: 1天 (下一个交易日)
+历史窗口大小: 60天
+模型重新训练间隔: 5个交易日
+多进程模式: 启用
+CPU核心数: 36
+多进程工作进程数: 28
+特征配置:
+  技术指标: 启用
+  指数特征: 启用
+  市场特征: 启用
+  增强特征: 启用
+预测时间: 交易日 21:10
+================================================================================
+✅ 目录结构已创建:
+   今日目录: /public/home/hpc/zhulei/superman/quant/code/012_LSTM-Transformer_predict_stock_01/output/20260209
+   模型目录: /public/home/hpc/zhulei/superman/quant/code/012_LSTM-Transformer_predict_stock_01/output/20260209/models
+   预测目录: /public/home/hpc/zhulei/superman/quant/code/012_LSTM-Transformer_predict_stock_01/output/20260209/predictions
+   图表目录: /public/home/hpc/zhulei/superman/quant/code/012_LSTM-Transformer_predict_stock_01/output/20260209/predictions/plots
+   详情目录: /public/home/hpc/zhulei/superman/quant/code/012_LSTM-Transformer_predict_stock_01/output/20260209/predictions/details
+[2026-02-09 12:41:25] [INFO] [utils] 所有目录已创建
+[2026-02-09 12:41:25] [INFO] [main] 手动训练模式启动...
+[2026-02-09 12:41:25] [INFO] [main] 开始训练所有股票的模型 (强制重新训练: True)
+[2026-02-09 12:41:25] [INFO] [main] 需要训练 3 支股票的模型
+[2026-02-09 12:41:25] [INFO] [main] 训练股票 600894 (1/3)
+[2026-02-09 12:41:25] [INFO] [main] 开始训练股票600894的模型
+[2026-02-09 12:41:25] [INFO] [feature_engineer] 开始加载指数数据...
+[2026-02-09 12:41:25] [INFO] [feature_engineer] 为股票shangzhengzhishu计算技术指标...
+[2026-02-09 12:41:26] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:26] [INFO] [feature_engineer] 成功加载指数: 上证指数 (shangzhengzhishu), 数据形状: (3911, 71)
+[2026-02-09 12:41:26] [INFO] [feature_engineer] 为股票shenzhengzongzhi计算技术指标...
+[2026-02-09 12:41:28] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:28] [INFO] [feature_engineer] 成功加载指数: 深证综指 (shenzhengzongzhi), 数据形状: (3911, 71)
+[2026-02-09 12:41:28] [INFO] [feature_engineer] 为股票shangzheng50计算技术指标...
+[2026-02-09 12:41:30] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:30] [INFO] [feature_engineer] 成功加载指数: 上证50 (shangzheng50), 数据形状: (3911, 71)
+[2026-02-09 12:41:30] [INFO] [feature_engineer] 为股票hushen300计算技术指标...
+[2026-02-09 12:41:31] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:31] [INFO] [feature_engineer] 成功加载指数: 沪深300 (hushen300), 数据形状: (3911, 71)
+[2026-02-09 12:41:31] [INFO] [feature_engineer] 为股票zhongzheng500计算技术指标...
+[2026-02-09 12:41:33] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:33] [INFO] [feature_engineer] 成功加载指数: 中证500 (zhongzheng500), 数据形状: (3911, 71)
+[2026-02-09 12:41:33] [INFO] [feature_engineer] 为股票shenzhengchengzhi计算技术指标...
+[2026-02-09 12:41:35] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:35] [INFO] [feature_engineer] 成功加载指数: 深证成指 (shenzhengchengzhi), 数据形状: (3911, 71)
+[2026-02-09 12:41:35] [INFO] [feature_engineer] 指数数据加载完成，共加载6个指数
+[2026-02-09 12:41:35] [INFO] [feature_engineer] 开始为股票600894准备特征...
+[2026-02-09 12:41:35] [INFO] [feature_engineer] 成功加载股票数据: 600894, 原始形状: (3911, 15)
+[2026-02-09 12:41:35] [INFO] [feature_engineer] 为股票600894计算技术指标...
+[2026-02-09 12:41:36] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:36] [INFO] [feature_engineer] 为股票600894计算指数特征...
+[2026-02-09 12:41:36] [INFO] [feature_engineer] 指数特征计算完成，新增特征数: 12
+[2026-02-09 12:41:36] [INFO] [feature_engineer] 为股票600894计算增强特征...
+[2026-02-09 12:41:38] [INFO] [feature_engineer] 增强特征计算完成，新增特征数: 9
+[2026-02-09 12:41:38] [INFO] [feature_engineer] 股票600894特征准备完成，最终形状: (800, 100)
+[2026-02-09 12:41:38] [INFO] [pipeline] 初始化训练管道 for 600894
+[2026-02-09 12:41:38] [INFO] [pipeline] 开始训练管道 for 600894
+[2026-02-09 12:41:38] [INFO] [feature_engineer] 序列创建完成: X形状=(740, 60, 98), y形状=(740,)
+[2026-02-09 12:41:38] [INFO] [predictor] 预测器初始化完成，设备: cpu
+[2026-02-09 12:41:38] [INFO] [predictor] 数据准备完成:
+[2026-02-09 12:41:38] [INFO] [predictor]   训练集: 444 样本
+[2026-02-09 12:41:38] [INFO] [predictor]   验证集: 148 样本
+[2026-02-09 12:41:38] [INFO] [predictor]   测试集: 148 样本
+[2026-02-09 12:41:38] [INFO] [predictor] 使用最佳参数训练最终模型...
+[2026-02-09 12:41:38] [INFO] [model] 📊 简化版LSTM模型参数总数: 42,049
+[2026-02-09 12:41:38] [INFO] [predictor] 使用简化版LSTM模型
+[2026-02-09 12:41:38] [INFO] [dataset] 数据集创建: X形状=torch.Size([444, 60, 98]), y形状=torch.Size([444, 1])
+[2026-02-09 12:41:38] [INFO] [dataset] 数据集创建: X形状=torch.Size([148, 60, 98]), y形状=torch.Size([148, 1])
+[2026-02-09 12:41:39] [INFO] [predictor] 🎯 新的最佳验证损失: 0.847555 (epoch 1)
+[2026-02-09 12:41:40] [INFO] [predictor] 🎯 新的最佳验证损失: 0.840855 (epoch 2)
+[2026-02-09 12:41:40] [INFO] [predictor] 🎯 新的最佳验证损失: 0.839043 (epoch 4)
+[2026-02-09 12:41:41] [INFO] [predictor] 🎯 新的最佳验证损失: 0.836399 (epoch 6)
+[2026-02-09 12:41:41] [INFO] [predictor] 🎯 新的最佳验证损失: 0.831179 (epoch 7)
+[2026-02-09 12:41:42] [INFO] [predictor] 轮次 10/100: 训练损失=0.812706, 验证损失=0.849142
+[2026-02-09 12:41:42] [INFO] [predictor] 🛑 早停触发于第 12 轮
+[2026-02-09 12:41:42] [INFO] [predictor] 最终模型训练完成，最佳验证损失: 0.831179
+[2026-02-09 12:41:42] [INFO] [dataset] 数据集创建: X形状=torch.Size([148, 60, 98]), y形状=torch.Size([148, 1])
+[2026-02-09 12:41:42] [INFO] [predictor] 📈 模型评估结果:
+[2026-02-09 12:41:42] [INFO] [predictor]   MAE (平均绝对误差): 1.1551
+[2026-02-09 12:41:42] [INFO] [predictor]   RMSE (均方根误差): 1.4234
+[2026-02-09 12:41:42] [INFO] [predictor]   方向准确性: 46.62%
+[2026-02-09 12:41:42] [INFO] [predictor]   相关性系数: 0.0094
+[2026-02-09 12:41:42] [INFO] [predictor]   R²分数: -0.4964
+[2026-02-09 12:41:42] [INFO] [predictor]   MAPE (平均绝对百分比误差): 251.57%
+[2026-02-09 12:41:42] [INFO] [predictor]   性能等级: very_poor (极差：模型预测效果差，不建议使用)
+[2026-02-09 12:41:42] [INFO] [utils] 模型已保存到: /public/home/hpc/zhulei/superman/quant/code/012_LSTM-Transformer_predict_stock_01/output/20260209/models/lstm_transformer_enhanced_lstm_transformer_600894_20260209_124142.pth
+[2026-02-09 12:41:42] [INFO] [pipeline] 训练管道完成 for 600894
+[2026-02-09 12:41:42] [INFO] [main] 股票600894模型训练成功
+[2026-02-09 12:41:43] [INFO] [main] 训练股票 300418 (2/3)
+[2026-02-09 12:41:43] [INFO] [main] 开始训练股票300418的模型
+[2026-02-09 12:41:43] [INFO] [feature_engineer] 开始加载指数数据...
+[2026-02-09 12:41:44] [INFO] [feature_engineer] 为股票shangzhengzhishu计算技术指标...
+[2026-02-09 12:41:45] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:45] [INFO] [feature_engineer] 成功加载指数: 上证指数 (shangzhengzhishu), 数据形状: (3911, 71)
+[2026-02-09 12:41:45] [INFO] [feature_engineer] 为股票shenzhengzongzhi计算技术指标...
+[2026-02-09 12:41:47] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:47] [INFO] [feature_engineer] 成功加载指数: 深证综指 (shenzhengzongzhi), 数据形状: (3911, 71)
+[2026-02-09 12:41:47] [INFO] [feature_engineer] 为股票shangzheng50计算技术指标...
+[2026-02-09 12:41:49] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:49] [INFO] [feature_engineer] 成功加载指数: 上证50 (shangzheng50), 数据形状: (3911, 71)
+[2026-02-09 12:41:49] [INFO] [feature_engineer] 为股票hushen300计算技术指标...
+[2026-02-09 12:41:50] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:50] [INFO] [feature_engineer] 成功加载指数: 沪深300 (hushen300), 数据形状: (3911, 71)
+[2026-02-09 12:41:50] [INFO] [feature_engineer] 为股票zhongzheng500计算技术指标...
+[2026-02-09 12:41:52] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:52] [INFO] [feature_engineer] 成功加载指数: 中证500 (zhongzheng500), 数据形状: (3911, 71)
+[2026-02-09 12:41:52] [INFO] [feature_engineer] 为股票shenzhengchengzhi计算技术指标...
+[2026-02-09 12:41:54] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:54] [INFO] [feature_engineer] 成功加载指数: 深证成指 (shenzhengchengzhi), 数据形状: (3911, 71)
+[2026-02-09 12:41:54] [INFO] [feature_engineer] 指数数据加载完成，共加载6个指数
+[2026-02-09 12:41:54] [INFO] [feature_engineer] 开始为股票300418准备特征...
+[2026-02-09 12:41:54] [INFO] [feature_engineer] 成功加载股票数据: 300418, 原始形状: (2687, 15)
+[2026-02-09 12:41:54] [INFO] [feature_engineer] 为股票300418计算技术指标...
+[2026-02-09 12:41:55] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:41:55] [INFO] [feature_engineer] 为股票300418计算指数特征...
+[2026-02-09 12:41:55] [INFO] [feature_engineer] 指数特征计算完成，新增特征数: 12
+[2026-02-09 12:41:55] [INFO] [feature_engineer] 为股票300418计算增强特征...
+[2026-02-09 12:41:56] [INFO] [feature_engineer] 增强特征计算完成，新增特征数: 9
+[2026-02-09 12:41:56] [INFO] [feature_engineer] 删除常数特征: 1个
+[2026-02-09 12:41:56] [INFO] [feature_engineer] 股票300418特征准备完成，最终形状: (800, 99)
+[2026-02-09 12:41:56] [INFO] [pipeline] 初始化训练管道 for 300418
+[2026-02-09 12:41:56] [INFO] [pipeline] 开始训练管道 for 300418
+[2026-02-09 12:41:56] [INFO] [feature_engineer] 序列创建完成: X形状=(740, 60, 97), y形状=(740,)
+[2026-02-09 12:41:56] [INFO] [predictor] 预测器初始化完成，设备: cpu
+[2026-02-09 12:41:56] [INFO] [predictor] 数据准备完成:
+[2026-02-09 12:41:56] [INFO] [predictor]   训练集: 444 样本
+[2026-02-09 12:41:56] [INFO] [predictor]   验证集: 148 样本
+[2026-02-09 12:41:56] [INFO] [predictor]   测试集: 148 样本
+[2026-02-09 12:41:56] [INFO] [predictor] 使用最佳参数训练最终模型...
+[2026-02-09 12:41:56] [INFO] [model] 📊 简化版LSTM模型参数总数: 41,793
+[2026-02-09 12:41:56] [INFO] [predictor] 使用简化版LSTM模型
+[2026-02-09 12:41:56] [INFO] [dataset] 数据集创建: X形状=torch.Size([444, 60, 97]), y形状=torch.Size([444, 1])
+[2026-02-09 12:41:56] [INFO] [dataset] 数据集创建: X形状=torch.Size([148, 60, 97]), y形状=torch.Size([148, 1])
+[2026-02-09 12:41:56] [INFO] [predictor] 🎯 新的最佳验证损失: 0.476445 (epoch 1)
+[2026-02-09 12:41:58] [INFO] [predictor] 🛑 早停触发于第 6 轮
+[2026-02-09 12:41:58] [INFO] [predictor] 最终模型训练完成，最佳验证损失: 0.476445
+[2026-02-09 12:41:58] [INFO] [dataset] 数据集创建: X形状=torch.Size([148, 60, 97]), y形状=torch.Size([148, 1])
+[2026-02-09 12:41:58] [INFO] [predictor] 📈 模型评估结果:
+[2026-02-09 12:41:58] [INFO] [predictor]   MAE (平均绝对误差): 2.7441
+[2026-02-09 12:41:58] [INFO] [predictor]   RMSE (均方根误差): 4.1335
+[2026-02-09 12:41:58] [INFO] [predictor]   方向准确性: 56.08%
+[2026-02-09 12:41:58] [INFO] [predictor]   相关性系数: 0.1924
+[2026-02-09 12:41:58] [INFO] [predictor]   R²分数: 0.0229
+[2026-02-09 12:41:58] [INFO] [predictor]   MAPE (平均绝对百分比误差): 172.25%
+[2026-02-09 12:41:58] [INFO] [predictor]   性能等级: very_poor (极差：模型预测效果差，不建议使用)
+[2026-02-09 12:41:58] [INFO] [utils] 模型已保存到: /public/home/hpc/zhulei/superman/quant/code/012_LSTM-Transformer_predict_stock_01/output/20260209/models/lstm_transformer_enhanced_lstm_transformer_300418_20260209_124158.pth
+[2026-02-09 12:41:58] [INFO] [pipeline] 训练管道完成 for 300418
+[2026-02-09 12:41:58] [INFO] [main] 股票300418模型训练成功
+[2026-02-09 12:41:59] [INFO] [main] 训练股票 002709 (3/3)
+[2026-02-09 12:41:59] [INFO] [main] 开始训练股票002709的模型
+[2026-02-09 12:41:59] [INFO] [feature_engineer] 开始加载指数数据...
+[2026-02-09 12:41:59] [INFO] [feature_engineer] 为股票shangzhengzhishu计算技术指标...
+[2026-02-09 12:42:00] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:42:00] [INFO] [feature_engineer] 成功加载指数: 上证指数 (shangzhengzhishu), 数据形状: (3911, 71)
+[2026-02-09 12:42:01] [INFO] [feature_engineer] 为股票shenzhengzongzhi计算技术指标...
+[2026-02-09 12:42:02] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:42:02] [INFO] [feature_engineer] 成功加载指数: 深证综指 (shenzhengzongzhi), 数据形状: (3911, 71)
+[2026-02-09 12:42:02] [INFO] [feature_engineer] 为股票shangzheng50计算技术指标...
+[2026-02-09 12:42:04] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:42:04] [INFO] [feature_engineer] 成功加载指数: 上证50 (shangzheng50), 数据形状: (3911, 71)
+[2026-02-09 12:42:04] [INFO] [feature_engineer] 为股票hushen300计算技术指标...
+[2026-02-09 12:42:06] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:42:06] [INFO] [feature_engineer] 成功加载指数: 沪深300 (hushen300), 数据形状: (3911, 71)
+[2026-02-09 12:42:06] [INFO] [feature_engineer] 为股票zhongzheng500计算技术指标...
+[2026-02-09 12:42:07] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:42:07] [INFO] [feature_engineer] 成功加载指数: 中证500 (zhongzheng500), 数据形状: (3911, 71)
+[2026-02-09 12:42:07] [INFO] [feature_engineer] 为股票shenzhengchengzhi计算技术指标...
+[2026-02-09 12:42:09] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:42:09] [INFO] [feature_engineer] 成功加载指数: 深证成指 (shenzhengchengzhi), 数据形状: (3911, 71)
+[2026-02-09 12:42:09] [INFO] [feature_engineer] 指数数据加载完成，共加载6个指数
+[2026-02-09 12:42:09] [INFO] [feature_engineer] 开始为股票002709准备特征...
+[2026-02-09 12:42:09] [INFO] [feature_engineer] 成功加载股票数据: 002709, 原始形状: (2929, 15)
+[2026-02-09 12:42:09] [INFO] [feature_engineer] 为股票002709计算技术指标...
+[2026-02-09 12:42:10] [INFO] [feature_engineer] 技术指标计算完成，新增特征数: 63
+[2026-02-09 12:42:10] [INFO] [feature_engineer] 为股票002709计算指数特征...
+[2026-02-09 12:42:10] [INFO] [feature_engineer] 指数特征计算完成，新增特征数: 12
+[2026-02-09 12:42:10] [INFO] [feature_engineer] 为股票002709计算增强特征...
+[2026-02-09 12:42:11] [INFO] [feature_engineer] 增强特征计算完成，新增特征数: 9
+[2026-02-09 12:42:11] [INFO] [feature_engineer] 删除常数特征: 1个
+[2026-02-09 12:42:11] [INFO] [feature_engineer] 股票002709特征准备完成，最终形状: (800, 99)
+[2026-02-09 12:42:11] [INFO] [pipeline] 初始化训练管道 for 002709
+[2026-02-09 12:42:11] [INFO] [pipeline] 开始训练管道 for 002709
+[2026-02-09 12:42:11] [INFO] [feature_engineer] 序列创建完成: X形状=(740, 60, 97), y形状=(740,)
+[2026-02-09 12:42:11] [INFO] [predictor] 预测器初始化完成，设备: cpu
+[2026-02-09 12:42:11] [INFO] [predictor] 数据准备完成:
+[2026-02-09 12:42:11] [INFO] [predictor]   训练集: 444 样本
+[2026-02-09 12:42:11] [INFO] [predictor]   验证集: 148 样本
+[2026-02-09 12:42:11] [INFO] [predictor]   测试集: 148 样本
+[2026-02-09 12:42:11] [INFO] [predictor] 使用最佳参数训练最终模型...
+[2026-02-09 12:42:11] [INFO] [model] 📊 简化版LSTM模型参数总数: 41,793
+[2026-02-09 12:42:11] [INFO] [predictor] 使用简化版LSTM模型
+[2026-02-09 12:42:11] [INFO] [dataset] 数据集创建: X形状=torch.Size([444, 60, 97]), y形状=torch.Size([444, 1])
+[2026-02-09 12:42:11] [INFO] [dataset] 数据集创建: X形状=torch.Size([148, 60, 97]), y形状=torch.Size([148, 1])
+[2026-02-09 12:42:12] [INFO] [predictor] 🎯 新的最佳验证损失: 0.537289 (epoch 1)
+[2026-02-09 12:42:13] [INFO] [predictor] 🛑 早停触发于第 6 轮
+[2026-02-09 12:42:13] [INFO] [predictor] 最终模型训练完成，最佳验证损失: 0.537289
+[2026-02-09 12:42:13] [INFO] [dataset] 数据集创建: X形状=torch.Size([148, 60, 97]), y形状=torch.Size([148, 1])
+[2026-02-09 12:42:13] [INFO] [predictor] 📈 模型评估结果:
+[2026-02-09 12:42:13] [INFO] [predictor]   MAE (平均绝对误差): 2.7123
+[2026-02-09 12:42:13] [INFO] [predictor]   RMSE (均方根误差): 3.6881
+[2026-02-09 12:42:13] [INFO] [predictor]   方向准确性: 54.05%
+[2026-02-09 12:42:13] [INFO] [predictor]   相关性系数: 0.0270
+[2026-02-09 12:42:13] [INFO] [predictor]   R²分数: -0.0084
+[2026-02-09 12:42:13] [INFO] [predictor]   MAPE (平均绝对百分比误差): 129.33%
+[2026-02-09 12:42:13] [INFO] [predictor]   性能等级: very_poor (极差：模型预测效果差，不建议使用)
+[2026-02-09 12:42:13] [INFO] [utils] 模型已保存到: /public/home/hpc/zhulei/superman/quant/code/012_LSTM-Transformer_predict_stock_01/output/20260209/models/lstm_transformer_enhanced_lstm_transformer_002709_20260209_124213.pth
+[2026-02-09 12:42:13] [INFO] [pipeline] 训练管道完成 for 002709
+[2026-02-09 12:42:13] [INFO] [main] 股票002709模型训练成功
+[2026-02-09 12:42:14] [INFO] [main] 模型训练完成: 3/3 支股票训练成功
+[2026-02-09 12:42:14] [INFO] [utils] 预测摘要已保存到: /public/home/hpc/zhulei/superman/quant/code/012_LSTM-Transformer_predict_stock_01/output/20260209/predictions/prediction_summary_20260209_124214.csv
+[2026-02-09 12:42:14] [INFO] [main] 训练结果摘要已保存: /public/home/hpc/zhulei/superman/quant/code/012_LSTM-Transformer_predict_stock_01/output/20260209/predictions/prediction_summary_20260209_124214.csv
+[2026-02-09 12:42:14] [INFO] [main] 手动训练完成
